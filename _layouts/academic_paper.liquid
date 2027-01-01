@@ -1,0 +1,29 @@
+---
+---
+<article class="sw-paper" id="{{ entry.key }}">
+  <div class="sw-venue">
+    {% if entry.journal %}{{ entry.journal }}{% else %}{{ entry.booktitle }}{% endif %}
+    {% if entry.volume %}<small>Vol. {{ entry.volume }}{% if entry.number %} ({{ entry.number }}){% endif %}</small>{% endif %}
+    {% if entry.pages %}<small>pp. {{ entry.pages | replace: '--', '–' }}</small>{% endif %}
+    {% if entry.eid %}<small>Article {{ entry.eid }}</small>{% endif %}
+  </div>
+  <div>
+    <h3><a href="{{ entry.url }}">{{ entry.title }}</a></h3>
+    <p class="sw-authors">
+      {%- for author in entry.author_array -%}
+        {%- unless forloop.first -%}, {% endunless -%}
+        {%- if author.last == 'Wu' and author.first == 'Shangyu' -%}
+          <strong>Shangyu Wu</strong>{% if entry.swrole %}<sup>{{ entry.swrole }}</sup>{% endif %}
+        {%- else -%}
+          {{ author.first }} {{ author.last }}
+        {%- endif -%}
+      {%- endfor -%}
+    </p>
+    {% if entry.swcites %}<p class="sw-distinction">{{ entry.swcites }} citations as of 20 December 2026</p>{% endif %}
+    {% if entry.note %}<p class="sw-distinction">{{ entry.note }}</p>{% endif %}
+    <details>
+      <summary>BibTeX</summary>
+      <pre>{{ entry.bibtex | hideCustomBibtex | escape }}</pre>
+    </details>
+  </div>
+</article>

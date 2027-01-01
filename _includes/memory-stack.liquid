@@ -1,0 +1,26 @@
+<svg class="sw-stack" viewBox="0 0 300 246" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="sw-dots" width="12" height="12" x="6" y="4" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="currentColor" opacity=".23"/></pattern>
+    <pattern id="sw-grid" patternUnits="userSpaceOnUse" width="24" height="12"><path d="M0 0 24 12M0 12 24 0" fill="none" stroke="currentColor" opacity=".55" stroke-width=".85"/></pattern>
+    <g id="sw-plane" stroke="currentColor" stroke-linejoin="round">
+      <path d="M0 48 96 0l96 48-96 48Z" fill="var(--global-bg-color)" stroke-width="1.5"/>
+      <path d="M0 48 96 0l96 48-96 48Z" fill="url(#sw-grid)"/>
+      <path d="M0 48v7l96 48 96-48v-7L96 96Z" fill="var(--sw-fill)" stroke-width="1.4"/>
+      <path d="M96 96v7"/>
+    </g>
+  </defs>
+  <path d="M4 9h292v226H4z" fill="url(#sw-dots)"/>
+  <g transform="translate(54 21)">
+    <g fill="none" stroke="currentColor" opacity=".7" stroke-dasharray="3 4">
+      <path d="M0 48v100M96 0v100M192 48v100M96 96v100"/>
+    </g>
+    <use href="#sw-plane" y="100"/>
+    <path fill="currentColor" opacity=".7" d="m36 142 60-30 12 6-60 30zm36 18 72-36 12 6-72 36z"/>
+    <use href="#sw-plane" y="50"/>
+    <path fill="currentColor" opacity=".65" d="m24 98 24-12 24 12-24 12zm48-24 24-12 24 12-24 12zm24 36 24-12 24 12-24 12z"/>
+    <use href="#sw-plane"/>
+    <path fill="currentColor" d="m36 42 24-12 24 12-24 12zm48 12 36-18 24 12-36 18z"/>
+    <path d="M60 42v-55m48 67V17l49-24h44M0 98H-28l-18-9m238 59h25l21 10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    <g fill="currentColor"><circle cx="60" cy="-13" r="3"/><circle cx="201" cy="-7" r="3"/><circle cx="-46" cy="89" r="3"/><circle cx="238" cy="158" r="3"/></g>
+  </g>
+</svg>

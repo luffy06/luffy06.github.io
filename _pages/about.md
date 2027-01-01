@@ -1,34 +1,47 @@
 ---
-layout: about
-title: about
+layout: default
+title: About
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
-
-profile:
-  align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
-
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
-
-announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
-
-latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+description: Shangyu Wu, postdoctoral researcher in computer science at MBZUAI. I study efficient language model inference, retrieval, and storage systems.
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
-
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
-
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+<div class="sw">
+  <section class="sw-hero" aria-labelledby="sw-name">
+    <div>
+      <h1 id="sw-name">Shangyu Wu</h1>
+      <p class="sw-byline">Postdoctoral Associate I in Computer Science</p>
+      <p class="sw-affiliation">Mohamed bin Zayed University of Artificial Intelligence<br>Abu Dhabi, United Arab Emirates</p>
+      <div class="sw-links">
+        <a href="mailto:{{ site.data.socials.email }}">{{ site.data.socials.email }}</a>
+        <a href="https://orcid.org/{{ site.data.socials.orcid_id }}">ORCID</a>
+        <a href="{{ site.data.socials.dblp_url }}">DBLP</a>
+        <a href="https://github.com/{{ site.data.socials.github_username }}">GitHub</a>
+        <a href="{{ site.data.socials.cv_pdf | relative_url }}" download>CV (PDF) <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+    {% include memory-stack.liquid %}
+  </section>
+  <div class="sw-intro">
+    <p>I study how to run large language models efficiently when memory and compute are limited. My research spans KV cache management, retrieval-augmented generation, and mobile agents. I also work on learned indexes and flash storage.</p>
+    <p>I work with Prof. Chun Jason Xue at MBZUAI. I earned my PhD in Computer Science at City University of Hong Kong in 2025, advised by Prof. Chun Jason Xue and Prof. Tei-Wei Kuo.</p>
+  </div>
+  <section aria-labelledby="highlights">
+    <div class="sw-section"><h2 id="highlights">Research highlights</h2><a href="{{ '/publications/' | relative_url }}">Selected publications <span aria-hidden="true">→</span></a></div>
+    <div class="sw-row">
+      <h3>Efficient inference</h3>
+      <p>How many layers does a language model need for a given input? <a href="{{ '/publications/' | relative_url }}#huang2026raee">RAEE</a> uses information from similar examples to guide early exits. <a href="{{ '/publications/' | relative_url }}#du2025flexinfer">FlexInfer</a> explores how to run language models on devices with limited memory.</p>
+    </div>
+    <div class="sw-row">
+      <h3>Retrieval</h3>
+      <p><a href="{{ '/publications/' | relative_url }}#wu2024refusion">ReFusion</a> integrates retrieved representations into language models. Our <a href="{{ '/publications/' | relative_url }}#wu2026ragsurvey">survey of retrieval-augmented generation</a> examines how NLP systems retrieve information and how researchers evaluate them.</p>
+    </div>
+    <div class="sw-row">
+      <h3>Data systems</h3>
+      <p><a href="{{ '/publications/' | relative_url }}#wu2022nfl">NFL</a> uses distribution transformation to make learned indexes more robust. <a href="{{ '/publications/' | relative_url }}#li2026coldcode">ColdCode</a> explores how encoding infrequently accessed data can improve the reliability and lifetime of 3D NAND flash.</p>
+    </div>
+  </section>
+  <section aria-labelledby="recognition">
+    <div class="sw-section"><h2 id="recognition">Recognition</h2><a href="{{ '/cv/' | relative_url }}">View CV <span aria-hidden="true">→</span></a></div>
+    <div class="sw-row"><h3>ACM RACS 2026</h3><p>Our paper <a href="{{ '/publications/' | relative_url }}#li2026hbfsim">HBFSim</a>, on simulating high-bandwidth flash in memory hierarchies for large language models, received the <strong>Best Paper Award</strong>.</p></div>
+  </section>
+</div>

@@ -2,7 +2,11 @@
   <!-- Nav Bar -->
   <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
     <div class="container">
-      {% if page.permalink != '/' %}
+      {% if page.permalink == '/' and site.enable_navbar_social != true %}
+        <a class="navbar-brand sw-brand" href="{{ '/' | relative_url }}" aria-label="Shangyu Wu home">
+          <img src="{{ '/assets/img/sw.svg' | relative_url }}" width="29" height="29" alt="">
+        </a>
+      {% elsif page.permalink != '/' %}
         <a class="navbar-brand title font-weight-lighter" href="{{ site.baseurl }}/">
           {% if site.title == 'blank' %}
             {% if site.first_name %}
