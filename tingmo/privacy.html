@@ -100,10 +100,19 @@
         <td>你的 API 密钥</td>
         <td>该密钥对应的服务商</td>
       </tr>
+      <tr>
+        <td>下载可选的 Qwen3-ASR 语音识别模型</td>
+        <td>不发送录音、文字稿或密钥；只有普通的下载请求</td>
+        <td>Hugging Face（huggingface.co）</td>
+      </tr>
     </table>
     <p>
       数据从你的手机直接发给你选择的服务商，只用于生成纪要或转写。每个服务、每种用途第一次使用前，App
       都会说明发送什么、发给谁，并征求你的同意。你不同意，就不会发送。
+    </p>
+    <p>
+      Qwen3-ASR 是可选的本机语音识别模型，只有你在设置里主动点击下载时才会连接 Hugging Face。和访问任何网站一样，对方会看到你的 IP
+      地址。下载后，模型在手机上运行，录音不会因此离开手机。
     </p>
     <p>App 不会附加设备标识。不过请求里带有你的 API 密钥，服务商可以据此把这些数据和你在它那里的账号对应起来。</p>
     <h2>第三方服务</h2>
@@ -166,10 +175,19 @@
           <td>Your API key</td>
           <td>The provider of that key</td>
         </tr>
+        <tr>
+          <td>Downloading the optional Qwen3-ASR speech model</td>
+          <td>No recording, transcript or key; an ordinary download request only</td>
+          <td>Hugging Face (huggingface.co)</td>
+        </tr>
       </table>
       <p>
         Data goes directly from your iPhone to the provider you choose, only to produce notes or a transcript. Before the first use of each provider
         for each purpose, the app tells you what is sent and to whom, and asks for your permission. If you decline, nothing is sent.
+      </p>
+      <p>
+        Qwen3-ASR is an optional on-device speech model. The app connects to Hugging Face only when you choose to download it in Settings. As with
+        any website, Hugging Face sees your IP address. The model then runs on your iPhone, and recordings stay on the device.
       </p>
       <p>The app adds no device identifier. Requests do carry your API key, so the provider can associate the data with your account there.</p>
       <h2>Third-party providers</h2>
