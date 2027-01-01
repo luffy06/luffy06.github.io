@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 date: 2026-05-12
 inline: true
 related_posts: false

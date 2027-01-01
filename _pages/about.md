@@ -1,34 +1,29 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle: Postdoctoral Associate I in Computer Science, <a href="https://mbzuai.ac.ae/">MBZUAI</a>.
+subtitle: Postdoctoral Researcher in Computer Science, <a href="https://mbzuai.ac.ae/">MBZUAI</a> &nbsp;·&nbsp; Abu Dhabi, UAE
 
-profile:
-  align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>Mohamed bin Zayed University of Artificial Intelligence</p>
-    <p>Abu Dhabi, UAE</p>
-    <p><a href="mailto:shangyuwu1006@gmail.com">shangyuwu1006@gmail.com</a></p>
-
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: true
+social: true
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: true
+  scrollable: true
+  limit: 5
 
 latest_posts:
   enabled: false
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  scrollable: true
+  limit: 3
 ---
 
-I am a postdoctoral researcher at Mohamed bin Zayed University of Artificial Intelligence (MBZUAI), where I work with Prof. Chun Jason Xue. I received my PhD in Computer Science from City University of Hong Kong in 2025, advised by Prof. Chun Jason Xue and Prof. Tei-Wei Kuo.
+My research interests span **AI systems**, data management, and storage.
 
-I study how to run large language models efficiently when memory and compute are limited. My research interests include KV cache management, retrieval-augmented generation, mobile agents, and learned indexes. I also work on flash storage.
+**Systems for AI**<br> I design systems that help AI models run faster and use less memory. My interests include LLM inference, retrieval-augmented generation, and on-device AI.
 
-Our paper [HBFSim](https://doi.org/10.1145/3848591.3856870), on simulating high-bandwidth flash in memory hierarchies for large language models, received the Best Paper Award at ACM RACS 2026.
+**AI for Systems**<br> I use AI to predict system behavior or replace traditional system components with learned models. A learned index, for example, predicts a record’s position from its key.
+
+I am a member of [FlashLab](https://flashlab.ae/) at MBZUAI, where I work with Prof. Chun Jason Xue. I currently lead [ClawMobile](https://clawmobile.ae/), a platform for running AI agents on smartphones, and a research project on **KV cache offloading and reuse** for LLM inference.
+
+I earned my PhD at City University of Hong Kong in 2025, advised by Prof. Xue and Prof. Tei-Wei Kuo.

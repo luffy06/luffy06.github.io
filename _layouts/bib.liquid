@@ -56,6 +56,11 @@
       {% assign author_array_limit = author_array_size %}
       {% if site.max_author_limit and author_array_size > site.max_author_limit %}
         {% assign author_array_limit = site.max_author_limit %}
+        {% for author in entry.author_array %}
+          {% if author.first == site.first_name and author.last == site.last_name and forloop.index > author_array_limit %}
+            {% assign author_array_limit = forloop.index %}
+          {% endif %}
+        {% endfor %}
       {% endif %}
 
       {%- for author in entry.author_array limit: author_array_limit -%}
@@ -151,7 +156,13 @@
     <!-- Journal/Book title and date -->
     {% assign proceedings = 'inproceedings,incollection' | split: ',' %}
     {% assign thesis = 'thesis,mastersthesis,phdthesis' | split: ',' %}
-    {% if entry.type == 'article' %}
+    {% if entry.abbr == 'TCAD' %}
+      {% capture entrytype %}<em>IEEE TCAD</em>{% endcapture %}
+    {% elsif entry.booktitle contains 'Findings of' %}
+      {% capture entrytype %}<em>In Findings of {{ entry.abbr }}</em>{% endcapture %}
+    {% elsif proceedings contains entry.type and entry.abbr and entry.publisher and entry.abbr != 'DATE' and entry.abbr != 'ASP-DAC' %}
+      {% capture entrytype %}<em>In {{ entry.abbr }}</em>{% endcapture %}
+    {% elsif entry.type == 'article' %}
       {% capture entrytype %}<em>{{ entry.journal }}</em>{% endcapture %}
     {% elsif proceedings contains entry.type %}
       {% capture entrytype %}<em>In {{ entry.booktitle }}</em>{% endcapture %}

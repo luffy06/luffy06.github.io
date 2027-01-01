@@ -455,6 +455,23 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
+.post-header .social .contact-icons {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  font-size: 1.5rem;
+  line-height: 1;
+  margin-bottom: 0.625rem;
+}
+
+.post-header .social .contact-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2rem;
+  min-width: 1.5rem;
+}
+
 .wechat-modal {
   display: none;
   position: fixed;

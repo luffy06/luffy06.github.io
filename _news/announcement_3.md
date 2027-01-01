@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2026-12-20
+date: 2026-11-19
 inline: true
 related_posts: false
 ---
 
-I updated my [CV](/assets/pdf/Shangyu_Wu_CV.pdf) and [selected publications](/publications/).
+Our paper [HBFSim](/publications/#HBFSim) won the [Best Paper Award](https://flashlab.ae/news) at ACM RACS 2026.
