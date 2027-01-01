@@ -4,20 +4,20 @@ const ninja = document.querySelector('ninja-keys');
 // add the home and posts menu items
 ninja.data = [{
     id: "nav-about",
-    title: "about",
+    title: "About",
     section: "Navigation",
     handler: () => {
       window.location.href = "/";
     },
   },{id: "nav-publications",
-          title: "publications",
-          description: "617 total citations · h-index 9 · i10-index 9 as of 20 December 2026. Download BibTeX for the ten papers in my CV.",
+          title: "Publications",
+          description: "617 total citations · h-index 9 · i10-index 9 as of 20 December 2026. Download BibTeX for all 23 publications.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
           },
         },{id: "nav-cv",
-          title: "cv",
+          title: "CV",
           description: "Shangyu Wu · Postdoctoral Associate I in Computer Science, MBZUAI",
           section: "Navigation",
           handler: () => {
@@ -26,11 +26,8 @@ ninja.data = [{
         },{id: "news-i-joined-mbzuai-as-a-postdoctoral-researcher-in-computer-science",
           title: 'I joined MBZUAI as a postdoctoral researcher in computer science.',
           description: "",
-          section: "News",},{id: "news-our-u-s-patent-on-data-encoding-for-3d-nand-flash-memory-was-granted",
-          title: 'Our U.S. patent on data encoding for 3D NAND flash memory was granted....',
-          description: "",
-          section: "News",},{id: "news-i-updated-my-cv-and-selected-publications",
-          title: 'I updated my CV and selected publications.',
+          section: "News",},{id: "news-our-paper-hbfsim-won-the-best-paper-award-at-acm-racs-2026",
+          title: 'Our paper HBFSim won the Best Paper Award at ACM RACS 2026.',
           description: "",
           section: "News",},{
         id: 'social-email',
